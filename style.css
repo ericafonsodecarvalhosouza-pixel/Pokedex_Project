@@ -106,3 +106,30 @@ h2{
 .pokemon-card strong {
     color: #333;
 }
+
+@media (max-width: 767px) {
+  main {
+    width: 90%;
+  }
+
+  .Busca {
+    flex-direction: column;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .resultado img {
+    width: 150px;
+  }
+
+  input::placeholder {
+    font-size: 12px;
+    color: rgb(255, 0, 0);
+  }
+}
